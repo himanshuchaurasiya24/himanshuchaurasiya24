@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="516" viewBox="0 0 1000 516">
+  <defs>
+    <pattern id="mg2" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2DDD3" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="MG2" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#mg2)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#CDC8BD" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Continuous Bone Paper Sheet -->
+  <rect x="0" y="0" width="1000" height="516" fill="#F6F4EE"/>
+  <rect x="0" y="0" width="1000" height="516" fill="url(#MG2)"/>
+  <rect x="1" y="1" width="998" height="514" fill="none" stroke="#19191C" stroke-width="2"/>
+
+  <!-- Section Title Plate -->
+  <rect x="31" y="23" width="286" height="28" fill="#19191C"/>
+  <rect x="27" y="19" width="286" height="28" fill="#19191C" stroke="#19191C" stroke-width="1.8"/>
+  <text x="40" y="37" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#FBBF24">
+    [02] FEATURED BLUEPRINTS
+  </text>
+  <rect x="321" y="19" width="12" height="28" fill="#4F46E5" stroke="#19191C" stroke-width="1.8"/>
+  <text x="970" y="37" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="10" letter-spacing="1" fill="#5A5A62">
+    SEC 02 // 01 PRIVATE · 01 OPEN SOURCE
+  </text>
+
+  <!-- ═══ LEFT CARD: AXIOM (Non-Sensitive Overview) ═══ -->
+  <g transform="translate(27, 64)">
+    <rect x="5" y="5" width="461" height="426" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="426" fill="#FAF8F5" stroke="#19191C" stroke-width="2"/>
+
+    <!-- Top Dark Spec Header -->
+    <rect x="0" y="0" width="461" height="34" fill="#19191C"/>
+    <circle cx="18" cy="17" r="4.5" fill="#EF4444"/>
+    <text x="30" y="21" font-family="'Space Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="1.3" fill="#FAF8F5">
+      BP-01 // AXIOM
+    </text>
+    <rect x="357" y="7" width="94" height="20" fill="#FBBF24"/>
+    <text x="404" y="21" text-anchor="middle" font-family="'Space Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#19191C">PRIVATE · v8.x</text>
+
+    <!-- Title & Tagline -->
+    <text x="20" y="64" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#19191C">◈ Axiom</text>
+    <rect x="20" y="75" width="421" height="38" fill="#EAE7E0" stroke="#19191C" stroke-width="1.3"/>
+    <rect x="20" y="75" width="6" height="38" fill="#4F46E5"/>
+    <text x="34" y="92" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#19191C">Zero-Knowledge Encrypted Digital Vault</text>
+    <text x="34" y="106" font-family="'Space Mono', ui-monospace, monospace" font-size="9.2" fill="#5A5A62">NON-SENSITIVE OVERVIEW · PROPRIETARY CLIENT</text>
+
+    <!-- Stack Tags -->
+    <g transform="translate(20, 124)" font-family="'Space Mono', ui-monospace, monospace" font-size="9.3" font-weight="700">
+      <rect x="0" y="0" width="76" height="20" fill="#4F46E5" stroke="#19191C" stroke-width="1.2"/>
+      <text x="38" y="13.5" text-anchor="middle" fill="#FAF8F5">Flutter 3</text>
+      <rect x="82" y="0" width="68" height="20" fill="#FBBF24" stroke="#19191C" stroke-width="1.2"/>
+      <text x="116" y="13.5" text-anchor="middle" fill="#19191C">Rust FFI</text>
+      <rect x="156" y="0" width="84" height="20" fill="#FAF8F5" stroke="#19191C" stroke-width="1.2"/>
+      <text x="198" y="13.5" text-anchor="middle" fill="#19191C">Riverpod 3</text>
+      <rect x="246" y="0" width="58" height="20" fill="#FAF8F5" stroke="#19191C" stroke-width="1.2"/>
+      <text x="275" y="13.5" text-anchor="middle" fill="#19191C">TFLite</text>
+      <rect x="310" y="0" width="82" height="20" fill="#19191C"/>
+      <text x="351" y="13.5" text-anchor="middle" fill="#FAF8F5">Biometrics</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="20" y1="158" x2="441" y2="158" stroke="#CDC8BD" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+    <!-- Highlights -->
+    <g font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="11.5" fill="#19191C">
+      <rect x="20" y="172" width="6" height="6" fill="#4F46E5"/>
+      <text x="34" y="179"><tspan font-weight="700">Privacy-First Boundary</tspan> — Client-side encryption before</text>
+      <text x="34" y="194" fill="#5A5A62">leaving the device; remote stores hold opaque blobs.</text>
+
+      <rect x="20" y="210" width="6" height="6" fill="#4F46E5"/>
+      <text x="34" y="217"><tspan font-weight="700">Hybrid Flutter + Rust Core</tspan> — Fluid UI paired with a</text>
+      <text x="34" y="232" fill="#5A5A62">compiled native core via flutter_rust_bridge FFI.</text>
+
+      <rect x="20" y="248" width="6" height="6" fill="#4F46E5"/>
+      <text x="34" y="255"><tspan font-weight="700">Hardware-Assisted Trust</tspan> — Integrates platform secure</text>
+      <text x="34" y="270" fill="#5A5A62">storage &amp; enclave concepts on mobile and desktop.</text>
+
+      <rect x="20" y="286" width="6" height="6" fill="#FBBF24" stroke="#19191C" stroke-width="0.9"/>
+      <text x="34" y="293"><tspan font-weight="700">Tiered Security &amp; Zero-Cache</tspan> — Flexible isolation modes</text>
+      <text x="34" y="308" fill="#5A5A62">with no persistent plaintext metadata caching.</text>
+
+      <rect x="20" y="324" width="6" height="6" fill="#FBBF24" stroke="#19191C" stroke-width="0.9"/>
+      <text x="34" y="331"><tspan font-weight="700">On-Device AI &amp; 8-Theme Engine</tspan> — TFLite document scan</text>
+      <text x="34" y="346" fill="#5A5A62">plus Draftsman Axon, Material 3, Glass &amp; Cyber themes.</text>
+    </g>
+
+    <!-- Bottom Sensitivity Footer Bar -->
+    <rect x="20" y="370" width="421" height="38" fill="#F6F4EE" stroke="#19191C" stroke-width="1.2"/>
+    <text x="32" y="387" font-family="'Space Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#EF4444">NOTE // CONFIDENTIALITY</text>
+    <text x="32" y="400" font-family="'Space Mono', ui-monospace, monospace" font-size="8.8" fill="#5A5A62">Crypto internals, formats, parameters &amp; source remain private.</text>
+  </g>
+
+  <!-- ═══ RIGHT CARD: LABLEDGER (Public Open Source) ═══ -->
+  <g transform="translate(508, 64)">
+    <rect x="5" y="5" width="461" height="426" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="426" fill="#FAF8F5" stroke="#19191C" stroke-width="2"/>
+
+    <!-- Top Iris Spec Header -->
+    <rect x="0" y="0" width="461" height="34" fill="#4F46E5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="13" y="12" width="9" height="9" fill="#FBBF24" stroke="#19191C" stroke-width="1"/>
+    <text x="29" y="21" font-family="'Space Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="1.3" fill="#FAF8F5">
+      BP-02 // LABLEDGER
+    </text>
+    <rect x="347" y="7" width="104" height="20" fill="#FAF8F5" stroke="#19191C" stroke-width="1.2"/>
+    <text x="399" y="21" text-anchor="middle" font-family="'Space Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#19191C">PUBLIC · v3.0.0</text>
+
+    <!-- Title & Tagline -->
+    <text x="20" y="64" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#19191C">⬡ LabLedger</text>
+    <rect x="20" y="75" width="421" height="38" fill="#EAE7E0" stroke="#19191C" stroke-width="1.3"/>
+    <rect x="20" y="75" width="6" height="38" fill="#FBBF24"/>
+    <text x="34" y="92" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#19191C">Medical Records Made Simple</text>
+    <text x="34" y="106" font-family="'Space Mono', ui-monospace, monospace" font-size="9.2" fill="#5A5A62">APACHE LICENSE · 170 DART FILES · ~29.3K LOC</text>
+
+    <!-- Stack Tags -->
+    <g transform="translate(20, 124)" font-family="'Space Mono', ui-monospace, monospace" font-size="9.3" font-weight="700">
+      <rect x="0" y="0" width="68" height="20" fill="#4F46E5" stroke="#19191C" stroke-width="1.2"/>
+      <text x="34" y="13.5" text-anchor="middle" fill="#FAF8F5">Flutter</text>
+      <rect x="74" y="0" width="84" height="20" fill="#19191C"/>
+      <text x="116" y="13.5" text-anchor="middle" fill="#FBBF24">Django REST</text>
+      <rect x="164" y="0" width="76" height="20" fill="#FAF8F5" stroke="#19191C" stroke-width="1.2"/>
+      <text x="202" y="13.5" text-anchor="middle" fill="#19191C">Riverpod</text>
+      <rect x="246" y="0" width="72" height="20" fill="#FAF8F5" stroke="#19191C" stroke-width="1.2"/>
+      <text x="282" y="13.5" text-anchor="middle" fill="#19191C">JWT Auth</text>
+      <rect x="324" y="0" width="74" height="20" fill="#FBBF24" stroke="#19191C" stroke-width="1.2"/>
+      <text x="361" y="13.5" text-anchor="middle" fill="#19191C">PDF / CSV</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="20" y1="158" x2="441" y2="158" stroke="#CDC8BD" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+    <!-- Highlights -->
+    <g font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="11.5" fill="#19191C">
+      <rect x="20" y="172" width="6" height="6" fill="#4F46E5"/>
+      <text x="34" y="179"><tspan font-weight="700">6-Platform Single Codebase</tspan> — Ships natively to Android,</text>
+      <text x="34" y="194" fill="#5A5A62">iOS, Windows, macOS, Linux &amp; Web from one repo.</text>
+
+      <rect x="20" y="210" width="6" height="6" fill="#4F46E5"/>
+      <text x="34" y="217"><tspan font-weight="700">End-to-End Lab Operations</tspan> — Billing, diagnosis types,</text>
+      <text x="34" y="232" fill="#5A5A62">pending queues, sample reports &amp; franchise workflows.</text>
+
+      <rect x="20" y="248" width="6" height="6" fill="#4F46E5"/>
+      <text x="34" y="255"><tspan font-weight="700">Doctor Analytics &amp; PDF Reports</tspan> — Growth charts plus</text>
+      <text x="34" y="270" fill="#5A5A62">3 selectable A4 PDF incentive statement templates.</text>
+
+      <rect x="20" y="286" width="6" height="6" fill="#FBBF24" stroke="#19191C" stroke-width="0.9"/>
+      <text x="34" y="293"><tspan font-weight="700">Multi-Channel Patient Dispatch</tspan> — WhatsApp, WhatsApp</text>
+      <text x="34" y="308" fill="#5A5A62">Web &amp; configurable Local SMS Gateway with tracking.</text>
+
+      <rect x="20" y="324" width="6" height="6" fill="#FBBF24" stroke="#19191C" stroke-width="0.9"/>
+      <text x="34" y="331"><tspan font-weight="700">SaaS Controls &amp; Auditability</tspan> — Quotas, RBAC, locks,</text>
+      <text x="34" y="346" fill="#5A5A62">paginated audit logs &amp; desktop F11 fullscreen UX.</text>
+    </g>
+
+    <!-- Bottom Metric Strip -->
+    <g transform="translate(20, 370)" font-family="'Space Mono', ui-monospace, monospace">
+      <rect x="0" y="0" width="136" height="38" fill="#19191C"/>
+      <text x="68" y="17" text-anchor="middle" font-size="13" font-weight="700" fill="#FBBF24">170</text>
+      <text x="68" y="30" text-anchor="middle" font-size="8.2" fill="#FAF8F5">DART FILES</text>
+
+      <rect x="142" y="0" width="136" height="38" fill="#4F46E5" stroke="#19191C" stroke-width="1.2"/>
+      <text x="210" y="17" text-anchor="middle" font-size="13" font-weight="700" fill="#FAF8F5">~29.3K</text>
+      <text x="210" y="30" text-anchor="middle" font-size="8.2" fill="#FBBF24">LINES OF DART</text>
+
+      <rect x="284" y="0" width="137" height="38" fill="#EAE7E0" stroke="#19191C" stroke-width="1.2"/>
+      <text x="352.5" y="17" text-anchor="middle" font-size="13" font-weight="700" fill="#19191C">6 OS</text>
+      <text x="352.5" y="30" text-anchor="middle" font-size="8.2" fill="#5A5A62">TARGETS</text>
+    </g>
+  </g>
+</svg>
