@@ -39,8 +39,24 @@
     <rect x="357" y="7" width="94" height="20" fill="#FBBF24"/>
     <text x="404" y="21" text-anchor="middle" font-family="'Space Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#19191C">PRIVATE · v8.x</text>
 
-    <!-- Title & Tagline -->
-    <text x="20" y="64" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#19191C">◈ Axiom</text>
+    <!-- Title & Tagline with exact Draftsman Axon logo_mark.svg emblem -->
+    <g transform="translate(18, 41) scale(0.145)">
+      <path d="M106 26 L176 186 H136 L106 116 L76 186 H36 L106 26 Z" fill="#19191C"/>
+      <path d="M100 20 L170 180 H130 L100 110 L70 180 H30 L100 20 Z" fill="#4F46E5" stroke="#19191C" stroke-width="5" stroke-linejoin="miter"/>
+      <path d="M100 20 L100 46" stroke="#19191C" stroke-width="3.6" stroke-linecap="square"/>
+      <path d="M100 134 L100 162" stroke="#19191C" stroke-width="3.6" stroke-linecap="square"/>
+      <path d="M104 49 L134 79 C134 109 119 129 104 139 C89 129 74 109 74 79 L104 49 Z" fill="#19191C"/>
+      <path d="M100 45 L130 75 C130 105 115 125 100 135 C85 125 70 105 70 75 L100 45 Z" fill="#FBBF24" stroke="#19191C" stroke-width="4.4" stroke-linejoin="miter"/>
+      <path d="M100 75 C94.5 75 90 79.5 90 85 C90 88.8 92.1 92.1 95.2 93.8 L92.8 115 H107.2 L104.8 93.8 C107.9 92.1 110 88.8 110 85 C110 79.5 105.5 75 100 75 Z" fill="#FFFFFF" stroke="#19191C" stroke-width="3.4" stroke-linejoin="miter"/>
+      <circle cx="100" cy="20" r="5.5" fill="#FBBF24" stroke="#19191C" stroke-width="3"/>
+      <circle cx="130" cy="75" r="5" fill="#FFFFFF" stroke="#19191C" stroke-width="3"/>
+      <circle cx="151" cy="136" r="4.8" fill="#FBBF24" stroke="#19191C" stroke-width="2.8"/>
+      <circle cx="70" cy="75" r="5" fill="#FFFFFF" stroke="#19191C" stroke-width="3"/>
+      <circle cx="49" cy="136" r="4.8" fill="#FBBF24" stroke="#19191C" stroke-width="2.8"/>
+      <circle cx="100" cy="135" r="4.8" fill="#FFFFFF" stroke="#19191C" stroke-width="2.8"/>
+      <circle cx="100" cy="162" r="4.4" fill="#FBBF24" stroke="#19191C" stroke-width="2.8"/>
+    </g>
+    <text x="52" y="64" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#19191C">Axiom</text>
     <rect x="20" y="75" width="421" height="38" fill="#EAE7E0" stroke="#19191C" stroke-width="1.3"/>
     <rect x="20" y="75" width="6" height="38" fill="#4F46E5"/>
     <text x="34" y="92" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#19191C">Zero-Knowledge Encrypted Digital Vault</text>

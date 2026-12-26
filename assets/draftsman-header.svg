@@ -94,15 +94,15 @@
     <polygon points="0,-6 -56,-38 -56,-14 0,18" fill="#EAE7E0" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 44)"/>
     <polygon points="0,-70 56,-38 0,-6 -56,-38" fill="#FAF8F5" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 44)"/>
 
-    <!-- Middle Iris Accent Layer -->
-    <polygon points="0,-16 42,-40 42,-20 0,4" fill="#3730A3" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 22)"/>
+    <!-- Middle Iris Accent Layer (exact logo.svg palette) -->
+    <polygon points="0,-16 42,-40 42,-20 0,4" fill="#19191C" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 22)"/>
     <polygon points="0,-16 -42,-40 -42,-20 0,4" fill="#4F46E5" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 22)"/>
-    <polygon points="0,-64 42,-40 0,-16 -42,-40" fill="#6366F1" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 22)"/>
+    <polygon points="0,-64 42,-40 0,-16 -42,-40" fill="#4F46E5" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 22)"/>
 
-    <!-- Top Amber Capstone Cube -->
-    <polygon points="0,-30 26,-45 26,-25 0,-10" fill="#D97706" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 0)"/>
-    <polygon points="0,-30 -26,-45 -26,-25 0,-10" fill="#F59E0B" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 0)"/>
-    <polygon points="0,-60 26,-45 0,-30 -26,-45" fill="#FBBF24" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 0)"/>
+    <!-- Top Amber Capstone Cube (exact logo.svg palette) -->
+    <polygon points="0,-30 26,-45 26,-25 0,-10" fill="#19191C" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 0)"/>
+    <polygon points="0,-30 -26,-45 -26,-25 0,-10" fill="#FBBF24" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 0)"/>
+    <polygon points="0,-60 26,-45 0,-30 -26,-45" fill="#FFFFFF" stroke="#19191C" stroke-width="1.6" stroke-linejoin="miter" transform="translate(0, 0)"/>
 
     <!-- Isometric Dimension Callout -->
     <line x1="62" y1="-26" x2="78" y2="-26" stroke="#4F46E5" stroke-width="1.2"/>

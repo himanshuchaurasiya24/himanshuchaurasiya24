@@ -83,25 +83,25 @@
 <br/><br/>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=himanshuchaurasiya24&show_icons=true&count_private=true&bg_color=FAF8F5&title_color=4F46E5&icon_color=4F46E5&text_color=19191C&border_color=19191C&border_radius=0&ring_color=FBBF24&card_width=440" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshuchaurasiya24&layout=compact&langs_count=8&bg_color=FAF8F5&title_color=4F46E5&text_color=19191C&border_color=19191C&border_radius=0&card_width=360" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=himanshuchaurasiya24&show_icons=true&count_private=true&bg_color=F6F4EE&title_color=4F46E5&icon_color=4F46E5&text_color=19191C&border_color=19191C&border_radius=0&ring_color=FBBF24&card_width=440" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshuchaurasiya24&layout=compact&langs_count=8&bg_color=F6F4EE&title_color=4F46E5&text_color=19191C&border_color=19191C&border_radius=0&card_width=360" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=himanshuchaurasiya24&background=FAF8F5&border=19191C&border_radius=0&ring=4F46E5&fire=EF4444&currStreakLabel=4F46E5&sideLabels=5A5A62&currStreakNum=19191C&sideNums=19191C&dates=5A5A62&stroke=CDC8BD&card_width=520" alt="GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com?user=himanshuchaurasiya24&background=F6F4EE&border=19191C&border_radius=0&ring=4F46E5&fire=EF4444&currStreakLabel=4F46E5&sideLabels=5A5A62&currStreakNum=19191C&sideNums=19191C&dates=5A5A62&stroke=CDC8BD&card_width=520" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=himanshuchaurasiya24&bg_color=FAF8F5&color=19191C&line=4F46E5&point=FBBF24&area=true&area_color=4F46E5&border_color=19191C&radius=0&custom_title=CONTRIBUTION%20MOMENTUM%20%2F%2F%2030D" alt="Contribution Activity Graph" />
+  <img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=himanshuchaurasiya24&bg_color=F6F4EE&color=19191C&line=4F46E5&point=FBBF24&area=true&area_color=4F46E5&border_color=19191C&radius=0&custom_title=CONTRIBUTION%20MOMENTUM%20%2F%2F%2030D" alt="Contribution Activity Graph" />
 </p>
 
 <p align="center">
-  <img width="94%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=himanshuchaurasiya24&theme=solarized" alt="GitHub Profile Details" />
+  <img width="94%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=himanshuchaurasiya24&theme=default" alt="GitHub Profile Details" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=himanshuchaurasiya24&theme=solarized" alt="Repos Per Language" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=himanshuchaurasiya24&theme=solarized" alt="Most Commit Language" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=himanshuchaurasiya24&theme=default" alt="Repos Per Language" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=himanshuchaurasiya24&theme=default" alt="Most Commit Language" />
   <img height="175" src="./assets/draftsman-productive-time.svg" alt="Commits (UTC +05:30 IST)" />
 </p>
 
